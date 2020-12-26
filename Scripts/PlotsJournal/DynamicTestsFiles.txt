@@ -1,0 +1,4 @@
+./DynamicTests/Teste2_AStar_Clus.csv Scenario-1
+./DynamicTests/Teste2_RRT_Clus.csv Scenario-1
+./DynamicTests/Teste2_AStar_UClus.csv Scenario-2
+./DynamicTests/Teste2_RRT_UClus.csv Scenario-2

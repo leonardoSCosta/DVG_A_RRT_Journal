@@ -1,0 +1,649 @@
+<?xml version="1.0"?>
+<!DOCTYPE ipe SYSTEM "ipe.dtd">
+<ipe version="70212" creator="Ipe 7.2.13">
+<info created="D:20200707012628" modified="D:20200816212412"/>
+<ipestyle name="basic">
+<symbol name="arrow/arc(spx)">
+<path stroke="sym-stroke" fill="sym-stroke" pen="sym-pen">
+0 0 m
+-1 0.333 l
+-1 -0.333 l
+h
+</path>
+</symbol>
+<symbol name="arrow/farc(spx)">
+<path stroke="sym-stroke" fill="white" pen="sym-pen">
+0 0 m
+-1 0.333 l
+-1 -0.333 l
+h
+</path>
+</symbol>
+<symbol name="arrow/ptarc(spx)">
+<path stroke="sym-stroke" fill="sym-stroke" pen="sym-pen">
+0 0 m
+-1 0.333 l
+-0.8 0 l
+-1 -0.333 l
+h
+</path>
+</symbol>
+<symbol name="arrow/fptarc(spx)">
+<path stroke="sym-stroke" fill="white" pen="sym-pen">
+0 0 m
+-1 0.333 l
+-0.8 0 l
+-1 -0.333 l
+h
+</path>
+</symbol>
+<symbol name="mark/circle(sx)" transformations="translations">
+<path fill="sym-stroke">
+0.6 0 0 0.6 0 0 e
+0.4 0 0 0.4 0 0 e
+</path>
+</symbol>
+<symbol name="mark/disk(sx)" transformations="translations">
+<path fill="sym-stroke">
+0.6 0 0 0.6 0 0 e
+</path>
+</symbol>
+<symbol name="mark/fdisk(sfx)" transformations="translations">
+<group>
+<path fill="sym-fill">
+0.5 0 0 0.5 0 0 e
+</path>
+<path fill="sym-stroke" fillrule="eofill">
+0.6 0 0 0.6 0 0 e
+0.4 0 0 0.4 0 0 e
+</path>
+</group>
+</symbol>
+<symbol name="mark/box(sx)" transformations="translations">
+<path fill="sym-stroke" fillrule="eofill">
+-0.6 -0.6 m
+0.6 -0.6 l
+0.6 0.6 l
+-0.6 0.6 l
+h
+-0.4 -0.4 m
+0.4 -0.4 l
+0.4 0.4 l
+-0.4 0.4 l
+h
+</path>
+</symbol>
+<symbol name="mark/square(sx)" transformations="translations">
+<path fill="sym-stroke">
+-0.6 -0.6 m
+0.6 -0.6 l
+0.6 0.6 l
+-0.6 0.6 l
+h
+</path>
+</symbol>
+<symbol name="mark/fsquare(sfx)" transformations="translations">
+<group>
+<path fill="sym-fill">
+-0.5 -0.5 m
+0.5 -0.5 l
+0.5 0.5 l
+-0.5 0.5 l
+h
+</path>
+<path fill="sym-stroke" fillrule="eofill">
+-0.6 -0.6 m
+0.6 -0.6 l
+0.6 0.6 l
+-0.6 0.6 l
+h
+-0.4 -0.4 m
+0.4 -0.4 l
+0.4 0.4 l
+-0.4 0.4 l
+h
+</path>
+</group>
+</symbol>
+<symbol name="mark/cross(sx)" transformations="translations">
+<group>
+<path fill="sym-stroke">
+-0.43 -0.57 m
+0.57 0.43 l
+0.43 0.57 l
+-0.57 -0.43 l
+h
+</path>
+<path fill="sym-stroke">
+-0.43 0.57 m
+0.57 -0.43 l
+0.43 -0.57 l
+-0.57 0.43 l
+h
+</path>
+</group>
+</symbol>
+<symbol name="arrow/fnormal(spx)">
+<path stroke="sym-stroke" fill="white" pen="sym-pen">
+0 0 m
+-1 0.333 l
+-1 -0.333 l
+h
+</path>
+</symbol>
+<symbol name="arrow/pointed(spx)">
+<path stroke="sym-stroke" fill="sym-stroke" pen="sym-pen">
+0 0 m
+-1 0.333 l
+-0.8 0 l
+-1 -0.333 l
+h
+</path>
+</symbol>
+<symbol name="arrow/fpointed(spx)">
+<path stroke="sym-stroke" fill="white" pen="sym-pen">
+0 0 m
+-1 0.333 l
+-0.8 0 l
+-1 -0.333 l
+h
+</path>
+</symbol>
+<symbol name="arrow/linear(spx)">
+<path stroke="sym-stroke" pen="sym-pen">
+-1 0.333 m
+0 0 l
+-1 -0.333 l
+</path>
+</symbol>
+<symbol name="arrow/fdouble(spx)">
+<path stroke="sym-stroke" fill="white" pen="sym-pen">
+0 0 m
+-1 0.333 l
+-1 -0.333 l
+h
+-1 0 m
+-2 0.333 l
+-2 -0.333 l
+h
+</path>
+</symbol>
+<symbol name="arrow/double(spx)">
+<path stroke="sym-stroke" fill="sym-stroke" pen="sym-pen">
+0 0 m
+-1 0.333 l
+-1 -0.333 l
+h
+-1 0 m
+-2 0.333 l
+-2 -0.333 l
+h
+</path>
+</symbol>
+<pen name="heavier" value="0.8"/>
+<pen name="fat" value="1.2"/>
+<pen name="ultrafat" value="2"/>
+<symbolsize name="large" value="5"/>
+<symbolsize name="small" value="2"/>
+<symbolsize name="tiny" value="1.1"/>
+<arrowsize name="large" value="10"/>
+<arrowsize name="small" value="5"/>
+<arrowsize name="tiny" value="3"/>
+<color name="red" value="1 0 0"/>
+<color name="green" value="0 1 0"/>
+<color name="blue" value="0 0 1"/>
+<color name="yellow" value="1 1 0"/>
+<color name="orange" value="1 0.647 0"/>
+<color name="gold" value="1 0.843 0"/>
+<color name="purple" value="0.627 0.125 0.941"/>
+<color name="gray" value="0.745"/>
+<color name="brown" value="0.647 0.165 0.165"/>
+<color name="navy" value="0 0 0.502"/>
+<color name="pink" value="1 0.753 0.796"/>
+<color name="seagreen" value="0.18 0.545 0.341"/>
+<color name="turquoise" value="0.251 0.878 0.816"/>
+<color name="violet" value="0.933 0.51 0.933"/>
+<color name="darkblue" value="0 0 0.545"/>
+<color name="darkcyan" value="0 0.545 0.545"/>
+<color name="darkgray" value="0.663"/>
+<color name="darkgreen" value="0 0.392 0"/>
+<color name="darkmagenta" value="0.545 0 0.545"/>
+<color name="darkorange" value="1 0.549 0"/>
+<color name="darkred" value="0.545 0 0"/>
+<color name="lightblue" value="0.678 0.847 0.902"/>
+<color name="lightcyan" value="0.878 1 1"/>
+<color name="lightgray" value="0.827"/>
+<color name="lightgreen" value="0.565 0.933 0.565"/>
+<color name="lightyellow" value="1 1 0.878"/>
+<dashstyle name="dashed" value="[4] 0"/>
+<dashstyle name="dotted" value="[1 3] 0"/>
+<dashstyle name="dash dotted" value="[4 2 1 2] 0"/>
+<dashstyle name="dash dot dotted" value="[4 2 1 2 1 2] 0"/>
+<textsize name="large" value="\large"/>
+<textsize name="small" value="\small"/>
+<textsize name="tiny" value="\tiny"/>
+<textsize name="Large" value="\Large"/>
+<textsize name="LARGE" value="\LARGE"/>
+<textsize name="huge" value="\huge"/>
+<textsize name="Huge" value="\Huge"/>
+<textsize name="footnote" value="\footnotesize"/>
+<textstyle name="center" begin="\begin{center}" end="\end{center}"/>
+<textstyle name="itemize" begin="\begin{itemize}" end="\end{itemize}"/>
+<textstyle name="item" begin="\begin{itemize}\item{}" end="\end{itemize}"/>
+<gridsize name="4 pts" value="4"/>
+<gridsize name="8 pts (~3 mm)" value="8"/>
+<gridsize name="16 pts (~6 mm)" value="16"/>
+<gridsize name="32 pts (~12 mm)" value="32"/>
+<gridsize name="10 pts (~3.5 mm)" value="10"/>
+<gridsize name="20 pts (~7 mm)" value="20"/>
+<gridsize name="14 pts (~5 mm)" value="14"/>
+<gridsize name="28 pts (~10 mm)" value="28"/>
+<gridsize name="56 pts (~20 mm)" value="56"/>
+<anglesize name="90 deg" value="90"/>
+<anglesize name="60 deg" value="60"/>
+<anglesize name="45 deg" value="45"/>
+<anglesize name="30 deg" value="30"/>
+<anglesize name="22.5 deg" value="22.5"/>
+<opacity name="10%" value="0.1"/>
+<opacity name="30%" value="0.3"/>
+<opacity name="50%" value="0.5"/>
+<opacity name="75%" value="0.75"/>
+<tiling name="falling" angle="-60" step="4" width="1"/>
+<tiling name="rising" angle="30" step="4" width="1"/>
+</ipestyle>
+<page>
+<layer name="poligonos"/>
+<layer name="vertices"/>
+<layer name="robos"/>
+<layer name="controlpoints"/>
+<layer name="alpha"/>
+<layer name="objetos"/>
+<view layers="poligonos vertices robos controlpoints alpha objetos" active="controlpoints"/>
+<path layer="objetos" matrix="0.924374 -0.381487 0.381487 0.924374 -173.212 268.505" stroke="darkgray" dash="dashed" pen="ultrafat">
+511.02 711.915 m
+576.848 552.407 l
+72.8476 344.407 l
+7.01911 503.915 l
+h
+</path>
+<group layer="vertices" matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539">
+<use matrix="1 0 0 1 102.131 117.354" name="mark/disk(sx)" pos="80 528" size="normal" stroke="gray"/>
+<use matrix="1 0 0 1 102.131 117.354" name="mark/disk(sx)" pos="88 525.856" size="normal" stroke="gray"/>
+<use matrix="1 0 0 1 102.131 117.354" name="mark/disk(sx)" pos="93.8564 520" size="normal" stroke="gray"/>
+<use matrix="1 0 0 1 102.131 117.354" name="mark/disk(sx)" pos="96 512" size="normal" stroke="gray"/>
+<use matrix="1 0 0 1 102.131 117.354" name="mark/disk(sx)" pos="93.8564 504" size="normal" stroke="gray"/>
+<use matrix="1 0 0 1 102.131 117.354" name="mark/disk(sx)" pos="88 498.144" size="normal" stroke="gray"/>
+<use matrix="1 0 0 1 102.131 117.354" name="mark/disk(sx)" pos="80 496" size="normal" stroke="gray"/>
+<use matrix="1 0 0 1 102.131 117.354" name="mark/disk(sx)" pos="72 498.144" size="normal" stroke="gray"/>
+<use matrix="1 0 0 1 102.131 117.354" name="mark/disk(sx)" pos="66.1436 504" size="normal" stroke="gray"/>
+<use matrix="1 0 0 1 102.131 117.354" name="mark/disk(sx)" pos="64 512" size="normal" stroke="gray"/>
+<use matrix="1 0 0 1 102.131 117.354" name="mark/disk(sx)" pos="66.1436 520" size="normal" stroke="gray"/>
+<use matrix="1 0 0 1 102.131 117.354" name="mark/disk(sx)" pos="72 525.856" size="normal" stroke="gray"/>
+<group>
+<path matrix="1 0 0 1 22.131 117.354" stroke="gray" pen="fat">
+16 0 0 16 160 512 e
+</path>
+<use matrix="1 0 0 1 102.131 117.354" name="mark/disk(sx)" pos="80 512" size="normal" stroke="gray"/>
+</group>
+</group>
+<use layer="controlpoints" matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="198.131 629.354" size="large" stroke="purple"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="326.131 669.354" size="large" stroke="purple"/>
+<group layer="vertices" matrix="0.924374 -0.381487 0.381487 0.924374 -67.099 190.269">
+<group>
+<path matrix="1 0 0 1 -80 0" stroke="gray" pen="fat">
+16 0 0 16 160 512 e
+</path>
+<use name="mark/disk(sx)" pos="80 512" size="normal" stroke="gray"/>
+</group>
+<use name="mark/disk(sx)" pos="80 528" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="88 525.856" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="93.8564 520" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="96 512" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="93.8564 504" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="88 498.144" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="80 496" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="72 498.144" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="66.1436 504" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="64 512" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="66.1436 520" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="72 525.856" size="normal" stroke="gray"/>
+</group>
+<group matrix="0.924374 -0.381487 0.381487 0.924374 87.8435 230.178">
+<group>
+<path matrix="1 0 0 1 -80 0" stroke="gray" pen="fat">
+16 0 0 16 160 512 e
+</path>
+<use name="mark/disk(sx)" pos="80 512" size="normal" stroke="gray"/>
+</group>
+<use name="mark/disk(sx)" pos="80 528" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="88 525.856" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="93.8564 520" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="96 512" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="93.8564 504" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="88 498.144" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="80 496" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="72 498.144" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="66.1436 504" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="64 512" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="66.1436 520" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="72 525.856" size="normal" stroke="gray"/>
+</group>
+<group matrix="0.924374 -0.381487 0.381487 0.924374 39.9521 198.016">
+<group>
+<path matrix="1 0 0 1 -80 0" stroke="gray" pen="fat">
+16 0 0 16 160 512 e
+</path>
+<use name="mark/disk(sx)" pos="80 512" size="normal" stroke="gray"/>
+</group>
+<use name="mark/disk(sx)" pos="80 528" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="88 525.856" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="93.8564 520" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="96 512" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="93.8564 504" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="88 498.144" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="80 496" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="72 498.144" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="66.1436 504" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="64 512" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="66.1436 520" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="72 525.856" size="normal" stroke="gray"/>
+</group>
+<group matrix="0.924374 -0.381487 0.381487 0.924374 59.9071 120.545">
+<group>
+<path matrix="1 0 0 1 -80 0" stroke="black" pen="fat">
+16 0 0 16 160 512 e
+</path>
+<use name="mark/disk(sx)" pos="80 512" size="normal" stroke="black"/>
+</group>
+<use name="mark/disk(sx)" pos="80 528" size="normal" stroke="black"/>
+<use name="mark/disk(sx)" pos="88 525.856" size="normal" stroke="black"/>
+<use name="mark/disk(sx)" pos="93.8564 520" size="normal" stroke="black"/>
+<use name="mark/disk(sx)" pos="96 512" size="normal" stroke="black"/>
+<use name="mark/disk(sx)" pos="93.8564 504" size="normal" stroke="black"/>
+<use name="mark/disk(sx)" pos="88 498.144" size="normal" stroke="black"/>
+<use name="mark/disk(sx)" pos="80 496" size="normal" stroke="black"/>
+<use name="mark/disk(sx)" pos="72 498.144" size="normal" stroke="black"/>
+<use name="mark/disk(sx)" pos="66.1436 504" size="normal" stroke="black"/>
+<use name="mark/disk(sx)" pos="64 512" size="normal" stroke="black"/>
+<use name="mark/disk(sx)" pos="66.1436 520" size="normal" stroke="black"/>
+<use name="mark/disk(sx)" pos="72 525.856" size="normal" stroke="black"/>
+</group>
+<group matrix="0.924374 -0.381487 0.381487 0.924374 185.27 172.661">
+<group>
+<path matrix="1 0 0 1 -80 0" stroke="gray" pen="fat">
+16 0 0 16 160 512 e
+</path>
+<use name="mark/disk(sx)" pos="80 512" size="normal" stroke="gray"/>
+</group>
+<use name="mark/disk(sx)" pos="80 528" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="88 525.856" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="93.8564 520" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="96 512" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="93.8564 504" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="88 498.144" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="80 496" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="72 498.144" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="66.1436 504" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="64 512" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="66.1436 520" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="72 525.856" size="normal" stroke="gray"/>
+</group>
+<group matrix="0.924374 -0.381487 0.381487 0.924374 152.168 134.395">
+<group>
+<path matrix="1 0 0 1 -80 0" stroke="gray" pen="fat">
+16 0 0 16 160 512 e
+</path>
+<use name="mark/disk(sx)" pos="80 512" size="normal" stroke="gray"/>
+</group>
+<use name="mark/disk(sx)" pos="80 528" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="88 525.856" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="93.8564 520" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="96 512" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="93.8564 504" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="88 498.144" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="80 496" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="72 498.144" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="66.1436 504" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="64 512" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="66.1436 520" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="72 525.856" size="normal" stroke="gray"/>
+</group>
+<group matrix="0.924374 -0.381487 0.381487 0.924374 -137.528 271.261">
+<group>
+<path matrix="1 0 0 1 -80 0" stroke="black" pen="fat">
+16 0 0 16 160 512 e
+</path>
+<use name="mark/disk(sx)" pos="80 512" size="normal" stroke="black"/>
+</group>
+<use name="mark/disk(sx)" pos="80 528" size="normal" stroke="black"/>
+<use name="mark/disk(sx)" pos="88 525.856" size="normal" stroke="black"/>
+<use name="mark/disk(sx)" pos="93.8564 520" size="normal" stroke="black"/>
+<use name="mark/disk(sx)" pos="96 512" size="normal" stroke="black"/>
+<use name="mark/disk(sx)" pos="93.8564 504" size="normal" stroke="black"/>
+<use name="mark/disk(sx)" pos="88 498.144" size="normal" stroke="black"/>
+<use name="mark/disk(sx)" pos="80 496" size="normal" stroke="black"/>
+<use name="mark/disk(sx)" pos="72 498.144" size="normal" stroke="black"/>
+<use name="mark/disk(sx)" pos="66.1436 504" size="normal" stroke="black"/>
+<use name="mark/disk(sx)" pos="64 512" size="normal" stroke="black"/>
+<use name="mark/disk(sx)" pos="66.1436 520" size="normal" stroke="black"/>
+<use name="mark/disk(sx)" pos="72 525.856" size="normal" stroke="black"/>
+</group>
+<group matrix="0.924374 -0.381487 0.381487 0.924374 -42.684 249.428">
+<group>
+<path matrix="1 0 0 1 -80 0" stroke="gray" pen="fat">
+16 0 0 16 160 512 e
+</path>
+<use name="mark/disk(sx)" pos="80 512" size="normal" stroke="gray"/>
+</group>
+<use name="mark/disk(sx)" pos="80 528" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="88 525.856" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="93.8564 520" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="96 512" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="93.8564 504" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="88 498.144" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="80 496" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="72 498.144" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="66.1436 504" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="64 512" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="66.1436 520" size="normal" stroke="gray"/>
+<use name="mark/disk(sx)" pos="72 525.856" size="normal" stroke="gray"/>
+</group>
+<group layer="objetos" matrix="1 0.00002469 -0.00002469 1 -14.4754 221.353">
+<path stroke="black" pen="fat">
+32 432 m
+48 416 l
+</path>
+<path stroke="black" pen="fat">
+48 432 m
+32 416 l
+</path>
+</group>
+<group layer="vertices" matrix="0.924374 -0.381487 0.381487 0.924374 301.477 202.594">
+<group>
+<path matrix="1 0 0 1 -80 0" stroke="blue" pen="fat">
+16 0 0 16 160 512 e
+</path>
+<use name="mark/disk(sx)" pos="80 512" size="normal" stroke="blue"/>
+</group>
+<use name="mark/disk(sx)" pos="80 528" size="normal" stroke="blue"/>
+<use name="mark/disk(sx)" pos="88 525.856" size="normal" stroke="blue"/>
+<use name="mark/disk(sx)" pos="93.8564 520" size="normal" stroke="blue"/>
+<use name="mark/disk(sx)" pos="96 512" size="normal" stroke="blue"/>
+<use name="mark/disk(sx)" pos="93.8564 504" size="normal" stroke="blue"/>
+<use name="mark/disk(sx)" pos="88 498.144" size="normal" stroke="blue"/>
+<use name="mark/disk(sx)" pos="80 496" size="normal" stroke="blue"/>
+<use name="mark/disk(sx)" pos="72 498.144" size="normal" stroke="blue"/>
+<use name="mark/disk(sx)" pos="66.1436 504" size="normal" stroke="blue"/>
+<use name="mark/disk(sx)" pos="64 512" size="normal" stroke="blue"/>
+<use name="mark/disk(sx)" pos="66.1436 520" size="normal" stroke="blue"/>
+<use name="mark/disk(sx)" pos="72 525.856" size="normal" stroke="blue"/>
+</group>
+<path layer="objetos" matrix="0.924374 -0.381487 0.381487 0.924374 -173.211 268.679" stroke="blue" dash="dashed" pen="fat" arrow="normal/normal">
+544 632 m
+40 424 l
+</path>
+<group layer="alpha" matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539">
+<path matrix="1 0 0 1 6.13107 117.354" stroke="black" pen="fat" arrow="normal/normal">
+498.959 613.412 m
+466.045 693.166 l
+</path>
+<path matrix="1 0 0 1 6.13107 117.354" stroke="black" pen="fat" arrow="normal/normal">
+498.959 613.412 m
+531.873 533.658 l
+</path>
+<use matrix="1 0 0 1 6.13107 117.354" name="mark/disk(sx)" pos="498.959 613.412" size="large" stroke="black"/>
+</group>
+<path layer="poligonos" matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" stroke="purple" pen="ultrafat">
+51.7738 0 0 51.7738 198.131 629.354 e
+</path>
+<path matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" stroke="purple" pen="ultrafat">
+41.3063 0 0 41.3063 446.131 653.291 e
+</path>
+<path matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" stroke="purple" pen="ultrafat">
+44.6797 0 0 44.6797 326.131 669.354 e
+</path>
+<use layer="controlpoints" matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="446.131 653.291" size="large" stroke="purple"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="198.131 681.128" size="large" stroke="purple" fill="green"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="172.244 674.191" size="large" stroke="purple" fill="green"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="153.294 655.241" size="large" stroke="purple" fill="green"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="146.357 629.354" size="large" stroke="purple" fill="green"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="153.294 603.467" size="large" stroke="purple" fill="green"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="172.244 584.517" size="large" stroke="purple" fill="green"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="198.131 577.58" size="large" stroke="purple" fill="green"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="223.915 584.695" size="large" stroke="purple" fill="green"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="242.968 603.467" size="large" stroke="purple" fill="green"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="249.905 629.354" size="large" stroke="purple" fill="green"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="242.968 655.241" size="large" stroke="purple" fill="green"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="224.018 674.191" size="large" stroke="purple" fill="green"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="326.131 624.674" size="large" stroke="purple" fill="green"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="348.471 630.66" size="large" stroke="purple" fill="green"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="364.825 647.014" size="large" stroke="purple" fill="green"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="370.811 669.354" size="large" stroke="purple" fill="green"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="364.825 691.694" size="large" stroke="purple" fill="green"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="348.469 708.045" size="large" stroke="purple" fill="green"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="326.131 714.034" size="large" stroke="purple" fill="green"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="303.791 708.048" size="large" stroke="purple" fill="green"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="287.437 691.694" size="large" stroke="purple" fill="green"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="281.451 669.354" size="large" stroke="purple" fill="green"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="287.437 647.014" size="large" stroke="purple" fill="green"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="303.793 630.663" size="large" stroke="purple" fill="green"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="446.131 611.984" size="large" stroke="purple" fill="green"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="466.784 617.518" size="large" stroke="purple" fill="green"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="481.903 632.637" size="large" stroke="purple" fill="green"/>
+<group layer="robos" matrix="0.655792 -0.754941 0.754941 0.655792 6.55413 312.058">
+<path stroke="black" fill="0.381 0.488 0.893" pen="undefined">
+109.982 644.417 m
+8.2023 0 0 -8.2023 118.131 645.354 119.54 637.274 a
+</path>
+<path stroke="black" fill="0.381 0.488 0.893" pen="undefined">
+109.982 644.417 m
+119.54 637.274 l
+</path>
+</group>
+<group matrix="0.847808 -0.530305 0.530305 0.847808 -215.808 207.703">
+<path stroke="black" fill="yellow" pen="undefined">
+109.982 644.417 m
+8.2023 0 0 -8.2023 118.131 645.354 119.54 637.274 a
+</path>
+<path stroke="black" fill="yellow" pen="undefined">
+109.982 644.417 m
+119.54 637.274 l
+</path>
+</group>
+<group matrix="0.48992 -0.871767 0.871767 0.48992 -418.334 419.861">
+<path stroke="black" fill="yellow" pen="undefined">
+109.982 644.417 m
+8.2023 0 0 -8.2023 118.131 645.354 119.54 637.274 a
+</path>
+<path stroke="black" fill="yellow" pen="undefined">
+109.982 644.417 m
+119.54 637.274 l
+</path>
+</group>
+<group matrix="0.272969 -0.962023 0.962023 0.272969 -343.903 578.299">
+<path stroke="black" fill="yellow" pen="undefined">
+109.982 644.417 m
+8.2023 0 0 -8.2023 118.131 645.354 119.54 637.274 a
+</path>
+<path stroke="black" fill="yellow" pen="undefined">
+109.982 644.417 m
+119.54 637.274 l
+</path>
+</group>
+<group matrix="0.452232 -0.8919 0.8919 0.452232 -271.93 486.479">
+<path stroke="black" fill="yellow" pen="undefined">
+109.982 644.417 m
+8.2023 0 0 -8.2023 118.131 645.354 119.54 637.274 a
+</path>
+<path stroke="black" fill="yellow" pen="undefined">
+109.982 644.417 m
+119.54 637.274 l
+</path>
+</group>
+<group matrix="0.555958 -0.831211 0.831211 0.555958 -272.95 302.73">
+<path stroke="black" fill="yellow" pen="undefined">
+109.982 644.417 m
+8.2023 0 0 -8.2023 118.131 645.354 119.54 637.274 a
+</path>
+<path stroke="black" fill="yellow" pen="undefined">
+109.982 644.417 m
+119.54 637.274 l
+</path>
+</group>
+<group matrix="0.446543 -0.894762 0.894762 0.446543 -175.679 432.972">
+<path stroke="black" fill="yellow" pen="undefined">
+109.982 644.417 m
+8.2023 0 0 -8.2023 118.131 645.354 119.54 637.274 a
+</path>
+<path stroke="black" fill="yellow" pen="undefined">
+109.982 644.417 m
+119.54 637.274 l
+</path>
+</group>
+<group matrix="0.486941 -0.873434 0.873434 0.486941 -436.427 463.773">
+<path stroke="black" fill="yellow" pen="undefined">
+109.982 644.417 m
+8.2023 0 0 -8.2023 118.131 645.354 119.54 637.274 a
+</path>
+<path stroke="black" fill="yellow" pen="undefined">
+109.982 644.417 m
+119.54 637.274 l
+</path>
+</group>
+<group matrix="0.613961 -0.789336 0.789336 0.613961 -160.52 274.188">
+<path stroke="black" fill="yellow" pen="undefined">
+109.982 644.417 m
+8.2023 0 0 -8.2023 118.131 645.354 119.54 637.274 a
+</path>
+<path stroke="black" fill="yellow" pen="undefined">
+109.982 644.417 m
+119.54 637.274 l
+</path>
+</group>
+<group matrix="0.995259 0.0972564 -0.0972564 0.995259 76.9674 60.2336">
+<path stroke="black" fill="yellow" pen="undefined">
+109.982 644.417 m
+8.2023 0 0 -8.2023 118.131 645.354 119.54 637.274 a
+</path>
+<path stroke="black" fill="yellow" pen="undefined">
+109.982 644.417 m
+119.54 637.274 l
+</path>
+</group>
+<use layer="controlpoints" matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="487.437 653.291" size="large" stroke="purple" fill="green"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="481.903 673.944" size="large" stroke="purple" fill="green"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="466.784 689.063" size="large" stroke="purple" fill="green"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="446.131 694.597" size="large" stroke="purple" fill="green"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="425.478 689.063" size="large" stroke="purple" fill="green"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="410.359 673.944" size="large" stroke="purple" fill="green"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="404.825 653.291" size="large" stroke="purple" fill="green"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="410.359 632.637" size="large" stroke="purple" fill="green"/>
+<use matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/fdisk(sfx)" pos="425.478 617.518" size="large" stroke="purple" fill="green"/>
+<text layer="vertices" matrix="0.999969 0.00777671 -0.00777671 0.999969 299.252 119.141" transformations="rigid" pos="13.2164 621.108" stroke="black" type="label" width="97.007" height="11.76" depth="3.35" halign="center" valign="center" size="LARGE">Active Region</text>
+<text matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 76.2598" transformations="translations" pos="488.633 770.643" stroke="black" type="label" width="27.041" height="11.957" depth="2.58" valign="baseline" size="LARGE" style="math">d_{AR}</text>
+<text matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" transformations="translations" pos="488.633 770.643" stroke="black" type="label" width="27.041" height="11.957" depth="2.58" valign="baseline" size="LARGE" style="math">d_{AR}</text>
+<text matrix="0.924374 -0.381487 0.381487 0.924374 312.148 184.963" transformations="translations" pos="46.1311 541.354" stroke="black" type="label" width="40.457" height="11.764" depth="0" valign="baseline" size="LARGE" style="math">Start</text>
+<text matrix="0.924374 -0.381487 0.381487 0.924374 -765.602 178.996" transformations="translations" pos="550.131 749.354" stroke="black" type="label" width="35.648" height="11.955" depth="0" valign="baseline" size="LARGE" style="math">Goal</text>
+<use layer="controlpoints" matrix="0.924374 -0.381487 0.381487 0.924374 -223.648 162.539" name="mark/cross(sx)" pos="550.131 749.354" size="large" stroke="red"/>
+</page>
+</ipe>

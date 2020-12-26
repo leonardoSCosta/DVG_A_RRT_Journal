@@ -1,0 +1,4 @@
+./StaticTests/Worst_A/Teste1_17:19.csv Worst-DVG+A*
+./StaticTests/WorstRRT/Teste1_17:30.csv Worst-RRT
+./StaticTests/Mixed/Teste1_17:46.csv Mixed
+./StaticTests/Stoppage/Teste1_17:35.csv Stoppage

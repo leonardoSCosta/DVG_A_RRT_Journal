@@ -1,0 +1,5 @@
+TestesLeafSize/Teste1_1:0.csv
+TestesLeafSize/Teste1_0:58.csv
+TestesLeafSize/Teste1_0:28.csv
+TestesLeafSize/Teste1_0:48.csv
+TestesLeafSize/Teste1_0:54.csv
